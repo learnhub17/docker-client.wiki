@@ -1,6 +1,9 @@
 Welcome to the docker-client wiki!
+For running this code, create a folder with name **daemon-client** with below scripts and copyfolder under **$HOME\appdata** :  
 
-For Setting taskscheduler and starting container without:
+`init.ps1, dockerrun.ps1, env.ps1, taskschedule.ps1, update.ps1,`  
+
+For Setting taskscheduler and starting container without logging:
 > powershell.exe C:\Users\demo\AppData\docker-client\init.ps1 E:\ v
 
 or,
